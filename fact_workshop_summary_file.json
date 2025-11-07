@@ -1,0 +1,122 @@
+[
+  {
+    "TechnicianName": "Jorge Lewis",
+    "CompanyName": "Rodriguez, Reilly and Hawkins",
+    "WorkTypeGroup": "TYRE",
+    "WorkPackCreateDateTime": "2025-04-23T07:46:11.000Z",
+    "WorkedTimeInHours": 2.266667,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 2.266667
+  },
+  {
+    "TechnicianName": "Beth Townsend",
+    "CompanyName": "Vazquez PLC",
+    "WorkTypeGroup": "BRAKES",
+    "WorkPackCreateDateTime": "2025-04-07T16:59:00.000Z",
+    "WorkedTimeInHours": 1.05,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 1.05
+  },
+  {
+    "TechnicianName": "Mrs. Stephanie Wade",
+    "CompanyName": "Parker-Frank",
+    "WorkTypeGroup": "AXLE",
+    "WorkPackCreateDateTime": "2025-05-01T06:58:10.000Z",
+    "WorkedTimeInHours": 0.566667,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 0.566667
+  },
+  {
+    "TechnicianName": "Tiffany Ross",
+    "CompanyName": "Castro, Garner and Wheeler",
+    "WorkTypeGroup": "AUX EQUIP - TAIL LIFT",
+    "WorkPackCreateDateTime": "2025-05-06T11:35:44.000Z",
+    "WorkedTimeInHours": 0.083333,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 0.083333
+  },
+  {
+    "TechnicianName": "Tiffany Williams",
+    "CompanyName": "Greene Group",
+    "WorkTypeGroup": "OTHER",
+    "WorkPackCreateDateTime": "2025-05-05T07:49:02.000Z",
+    "WorkedTimeInHours": 0.6,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 0.6
+  },
+  {
+    "TechnicianName": "Glenn Fletcher",
+    "CompanyName": "Farmer-Monroe",
+    "WorkTypeGroup": "AUX EQUIP - REEFER",
+    "WorkPackCreateDateTime": "2025-05-07T11:56:07.000Z",
+    "WorkedTimeInHours": 3.933333,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 3.933333
+  },
+  {
+    "TechnicianName": "Jocelyn Burton",
+    "CompanyName": "Robinson LLC",
+    "WorkTypeGroup": "SUPERSTRUCTURE",
+    "WorkPackCreateDateTime": "2025-03-13T12:11:30.000Z",
+    "WorkedTimeInHours": 1.083333,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 1.083333
+  },
+  {
+    "TechnicianName": "Michael Blackwell",
+    "CompanyName": "Jarvis Group",
+    "WorkTypeGroup": "BRAKES",
+    "WorkPackCreateDateTime": "2025-05-05T08:31:33.000Z",
+    "WorkedTimeInHours": 3.216667,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 3.216667
+  },
+  {
+    "TechnicianName": "Justin Manning",
+    "CompanyName": "Gibson Inc",
+    "WorkTypeGroup": "INSPECTION",
+    "WorkPackCreateDateTime": "2025-05-06T14:29:24.000Z",
+    "WorkedTimeInHours": 1.15,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 1.15
+  },
+  {
+    "TechnicianName": "Jessica Mckee",
+    "CompanyName": "Butler, Curry and Williams",
+    "WorkTypeGroup": "SUPERSTRUCTURE",
+    "WorkPackCreateDateTime": "2025-05-01T06:49:31.000Z",
+    "WorkedTimeInHours": 0.116667,
+    "TotalWorkInProgressTime": 0,
+    "TotalStoppedTime": 0,
+    "CountStoppedState": 0,
+    "DurationStartToDone": 0,
+    "RecordedVsApproved": 0.116667
+  }
+]
