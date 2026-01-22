@@ -1,9 +1,3 @@
-Based on the structure of a Medallion Architecture (Bronze/Silver/Gold) combined with a React frontend, here is a comprehensive `README.md` file designed for your POC.
-
-This file highlights the modern data stack and the specific engineering skills required for the job description you shared earlier (Python, ETL, and automated deployments).
-
----
-
 # Medallion Architecture React Dashboard POC
 
 This Proof of Concept (POC) demonstrates an end-to-end data engineering pipeline using the **Medallion Architecture** to process raw data into actionable insights, visualized through a modern **React.js Dashboard**.
